@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shabin Britto S — UI/UX Designer Portfolio</title>
+
+<style>
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* VARIABLES */
+:root {
+  --primary: #2563eb;
+  --bg: #ffffff;
+  --text: #111827;
+  --subtext: #6b7280;
+  --border: rgba(0,0,0,0.1);
+}
+
+/* BODY */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background: white;
+}
+
+nav h2 {
+  color: var(--primary);
+}
+
+nav a {
+  text-decoration: none;
+  margin-left: 20px;
+  color: var(--subtext);
+}
+
+nav a:hover {
+  color: var(--primary);
+}
+
+/* HERO */
+.hero {
+  padding: 4rem 2rem;
+  max-width: 800px;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero p {
+  margin-top: 1rem;
+  color: var(--subtext);
+}
+
+.hero button {
+  margin-top: 1.5rem;
+  padding: 10px 20px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* SECTION */
+section {
+  padding: 3rem 2rem;
+}
+
+/* PROJECTS */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid var(--border);
+  padding: 1rem;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+/* ABOUT */
+.about {
+  max-width: 700px;
+}
+
+/* CONTACT */
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+}
+
+.contact button {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 1rem;
+  border-top: 1px solid var(--border);
+  color: var(--subtext);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h2>Shabin Britto</h2>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Hi, I'm <span style="color: var(--primary);">Shabin Britto S</span></h1>
+  <p style="font-size: 18px; color: var(--subtext); margin-bottom: 1rem;">UI/UX Designer</p>
+  <p>I craft clean, intuitive digital experiences that put users first — blending thoughtful design with technical understanding to build products that feel effortless.</p>
+  <button onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})">View my work</button>
+  <button style="background: white; color: var(--primary); border: 1px solid var(--primary); margin-left: 10px;" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Get in touch</button>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <h2>About</h2>
+  <h3 style="color: var(--subtext); font-weight: normal; margin-bottom: 2rem;">Who I am</h3>
+  <div style="display: flex; gap: 2rem; align-items: flex-start;">
+    <div style="min-width: 80px;">
+      <div style="width: 80px; height: 80px; background: var(--primary); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-size: 24px; font-weight: bold;">SB</div>
+    </div>
+    <div>
+      <p>
+        I'm Shabin Britto S, a UI/UX Designer with a strong foundation in both design and programming. I'm passionate about solving real-world problems through thoughtful interfaces and user-centered thinking. With hands-on experience in languages like Java, Python, C, and C++, I bridge the gap between design and development — creating experiences that are not only beautiful but technically sound. I thrive on turning complex ideas into simple, elegant solutions that genuinely help people.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Skills</h2>
+  <p style="color: var(--subtext); margin-bottom: 2rem;">What I work with</p>
+  <div class="projects">
+    <div class="card" style="border: none; text-align: center; padding: 20px;">
+      <p style="font-weight: bold; margin-bottom: 10px;">Java</p>
+    </div>
+    <div class="card" style="border: none; text-align: center; padding: 20px;">
+      <p style="font-weight: bold; margin-bottom: 10px;">Python</p>
+    </div>
+    <div class="card" style="border: none; text-align: center; padding: 20px;">
+      <p style="font-weight: bold; margin-bottom: 10px;">C</p>
+    </div>
+    <div class="card" style="border: none; text-align: center; padding: 20px;">
+      <p style="font-weight: bold; margin-bottom: 10px;">C++</p>
+    </div>
+    <div class="card" style="border: none; text-align: center; padding: 20px;">
+      <p style="font-weight: bold; margin-bottom: 10px;">HTML</p>
+    </div>
+    <div class="card" style="border: none; text-align: center; padding: 20px;">
+      <p style="font-weight: bold; margin-bottom: 10px;">MySQL</p>
+    </div>
+    <div class="card" style="border: none; text-align: center; padding: 20px;">
+      <p style="font-weight: bold; margin-bottom: 10px;">UI/UX Design</p>
+    </div>
+    <div class="card" style="border: none; text-align: center; padding: 20px;">
+      <p style="font-weight: bold; margin-bottom: 10px;">Wireframing</p>
+    </div>
+    <div class="card" style="border: none; text-align: center; padding: 20px;">
+      <p style="font-weight: bold; margin-bottom: 10px;">Prototyping</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2>
+  <p style="color: var(--subtext); margin-bottom: 2rem;">Things I've built</p>
+  <div class="projects">
+    <div class="card">
+      <p style="color: var(--primary); font-size: 12px; font-weight: bold; margin-bottom: 10px;">Featured project</p>
+      <h3>Second Hand Students Marketplace</h3>
+      <p>A platform designed to help students buy and sell second-hand products within their campus community. It reduces waste, saves money, and builds a trusted peer-to-peer marketplace tailored specifically for student needs.</p>
+      <p style="margin-top: 1rem; color: var(--subtext); font-size: 14px;">
+        <span style="display: inline-block; background: #e0e7ff; padding: 4px 8px; border-radius: 4px; margin-right: 8px;">HTML</span>
+        <span style="display: inline-block; background: #e0e7ff; padding: 4px 8px; border-radius: 4px; margin-right: 8px;">MySQL</span>
+        <span style="display: inline-block; background: #e0e7ff; padding: 4px 8px; border-radius: 4px; margin-right: 8px;">Java</span>
+        <span style="display: inline-block; background: #e0e7ff; padding: 4px 8px; border-radius: 4px;">UI/UX Design</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+  <h3 style="color: var(--subtext); font-weight: normal; margin-bottom: 2rem;">Let's connect</h3>
+  <div style="max-width: 500px;">
+    <div style="margin-bottom: 1.5rem;">
+      <p style="margin-bottom: 0.5rem; font-weight: bold;">Email</p>
+      <a href="mailto:m.shabinbritto@gmail.com" style="color: var(--primary); text-decoration: none;">m.shabinbritto@gmail.com</a>
+    </div>
+    <div>
+      <p style="margin-bottom: 0.5rem; font-weight: bold;">LinkedIn</p>
+      <a href="https://linkedin.com/in/shabin-britto" style="color: var(--primary); text-decoration: none;" target="_blank">linkedin.com/in/shabin-britto</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Shabin Britto S — Designed with care</p>
+</footer>
+
+</body>
+</html>
